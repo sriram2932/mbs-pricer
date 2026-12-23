@@ -1,0 +1,5 @@
+id,name,balance,wac_pct,pass_through_pct,wam_months,wala_months,base_psa
+current-30yr,Current coupon 30 year,100000000,6.0,5.5,348,12,100
+premium-30yr,Premium 30 year,75000000,7.0,6.5,330,30,150
+discount-30yr,Discount 30 year,120000000,4.5,4.0,300,60,75
+fifteen-year,15 year pool,50000000,5.375,5.0,168,12,100
